@@ -1,3 +1,3 @@
 export default function App() {
-  return <div>ola</div>;
+  return <div>teste</div>;
 }
